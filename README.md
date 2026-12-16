@@ -5,7 +5,7 @@
 
   **Selected in-game audio, through your controller speaker.**
 
-  DualSense speaker support for GTA VI running on VODKA 0.7.1.
+  DualSense speaker support for GTA VI running on VODKA. Tested on VODKA 0.7.1–0.7.6.
 
   ![Version](https://img.shields.io/badge/version-0.6.4-ea6f92)
   ![Platform](https://img.shields.io/badge/platform-Windows%20x64-303040)
@@ -15,6 +15,8 @@
 </div>
 
 ## About
+
+**100% vibe-coded.** The mod was developed entirely through AI-assisted vibe coding, with hands-on testing and feedback from the project author.
 
 VI DualSense Audio is an experimental, independent offline mod that routes supported game audio to the DualSense speaker through a Windows audio endpoint. The in-game menu lets you change the output, gain, effects and device without restarting the game.
 
@@ -34,18 +36,19 @@ Phone conversation voices, navigation prompts and individual sound-category rout
 
 ## Requirements
 
-- Windows x64, VODKA **0.7.1**, matching Xbox title build **1.0.2.1**.
+- Windows x64, VODKA (**tested versions: 0.7.1–0.7.6**, as reported by the project author), matching Xbox title build **1.0.2.1**.
 - A compatible VISE installation with HUD/key plugin support (ABI 1.4).
 - A DualSense with an active Windows playback endpoint. USB is recommended.
 - For Bluetooth, a separately configured audio bridge exposing a working controller speaker endpoint is required; Bluetooth audio is not built into this mod.
 
-Compatibility with other game builds, launchers, controllers or mod combinations has not been established. Offline play only.
+Compatibility outside the tested VODKA range, with other game builds, launchers, controllers or mod combinations has not been established. Offline play only.
 
 ## Installation
 
 1. Close the game completely. Back up the existing mod files, if any, outside the game's mod directories.
-2. Download the matching installation ZIP from the repository's **Releases** section.
-3. Extract the `mods` and `plugins` folders into your VODKA root:
+2. Make sure [VISE](https://github.com/letilav0/VISE) is already installed in your VODKA directory. If it is missing, install VISE before installing this mod.
+3. Download the matching installation ZIP from the repository's **Releases** section.
+4. Extract the `mods` and `plugins` folders into your VODKA root:
    ```text
    VODKA/
    ├── mods/
@@ -54,9 +57,9 @@ Compatibility with other game builds, launchers, controllers or mod combinations
    └── plugins/
        └── VI-DualSenseOverlay.asi
    ```
-4. Check that `vise.ini` includes `enable_overlay = true` under `[vise]`.
-5. Connect your controller, check that its audio device works in Windows, then launch the game.
-6. Press **F11**, select **DualSense** as the audio output, and adjust the gain if necessary.
+5. Check that `vise.ini` includes `enable_overlay = true` under `[vise]`.
+6. Connect your controller, check that its audio device works in Windows, then launch the game.
+7. Press **F11**, select **DualSense** as the audio output, and adjust the gain if necessary.
 
 **Updating from 0.6.0–0.6.3:** replace only `plugins/VI-DualSenseOverlay.asi`. Keep your working audio DLL and INI. Old gamepad-navigation and input-blocking settings are ignored by this release. Do not leave duplicate copies of the plugin.
 
@@ -103,6 +106,12 @@ See [build instructions](docs/BUILD.md), [test results](docs/TESTS.txt) and [dev
 - [ ] Independently selectable audio categories.
 - [ ] More reliable routing for phone conversation and navigation voices.
 - [ ] Wider build and Bluetooth compatibility testing.
+
+## Community feedback
+
+Feature ideas, suggestions and reports of missing sounds are welcome! Open an issue in the repository to share your feedback.
+
+If you have played GTA VI on PS5, please tell us which sounds are actually played through the DualSense speaker in the original game. Describe the sound and the specific gameplay event that triggers it, and whether it is also audible on the main speakers. Your observations will help us bring the mod closer to the original PS5 experience.
 
 ## Credits and license
 
