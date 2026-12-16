@@ -1,0 +1,4 @@
+LIBRARY AVRT.dll
+EXPORTS
+AvSetMmThreadCharacteristicsW
+AvRevertMmThreadCharacteristics

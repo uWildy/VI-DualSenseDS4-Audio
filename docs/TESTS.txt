@@ -1,0 +1,8 @@
+PASS 0.6.4: mock HUD, version, registration, four rows, device recovery, effects, output, gain, save retry, no scanner access, debug opt-in, F11 only, Esc ignored, no tick or pad API, survey, capture, keyboard UI, seven resolutions.
+PASS: group boundaries, snapshot activity, classic/extended/free phase bounds and schedules, route key round-trip.
+input=480 output=480 per tick; end queue=1440, peak=1920, ratio=1.0000, consumed=1440480, rendered=1440000
+input=480 output=447 per tick; end queue=3212, peak=3215, ratio=1.0738, consumed=1438708, rendered=1341000
+input=480 output=490 per tick; end queue=950, peak=1920, ratio=0.9796, consumed=1440970, rendered=1470000
+PASS
+
+Overlay: Windows x64 PE32+ built on Linux. No live Windows/game test. Audio DLL unchanged from the previous package.
