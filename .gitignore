@@ -1,0 +1,10 @@
+# Build output
+build/
+dist/
+*.obj
+*.lib
+*.dll
+*.asi
+*.exe
+*.log
+tests/hud.svg
